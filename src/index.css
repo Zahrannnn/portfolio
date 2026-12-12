@@ -136,7 +136,7 @@ body {
 }
 
 @utility banner-text-responsive {
-  @apply text-[clamp(68px,12vw,200px)] leading-[0.53] tracking-[-0.02em];
+  @apply text-[clamp(60px,11vw,180px)] leading-[0.92] tracking-[-0.02em];
 }
 
 @utility value-text-responsive {

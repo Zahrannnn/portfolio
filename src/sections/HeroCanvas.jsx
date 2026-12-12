@@ -64,13 +64,11 @@ export default function HeroCanvas({ isMobile, onLoadComplete }) {
       <AdaptiveDpr pixelated={isMobile} />
       <AdaptiveEvents />
       <ambientLight intensity={isMobile ? 0.65 : 0.5} />
-      <Float speed={isMobile ? 0.35 : 0.5} floatIntensity={isMobile ? 0.4 : 1}>
-        <Planet
-          scale={isMobile ? 0.55 : 1}
-          lowDetail={isMobile}
-          position={isMobile ? [0.9, -1.2, 0] : [0, 0, 0]}
-        />
-      </Float>
+      {!isMobile && (
+        <Float speed={0.5} floatIntensity={1}>
+          <Planet scale={1} lowDetail={false} position={[0.6, 1.1, 0]} />
+        </Float>
+      )}
       {!isMobile ? (
         <Environment resolution={128}>
           <group rotation={[-Math.PI / 3, 4, 1]}>
