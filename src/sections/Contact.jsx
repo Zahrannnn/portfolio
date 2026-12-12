@@ -6,7 +6,8 @@ import ResumeCard from "../components/ResumeCard";
 
 const Contact = () => {
   const text = `Got a question, an idea, or a project?
-    We’d love to hear from you and discuss further!`;
+    Tell me what you need built and
+    I’ll tell you exactly how I’d approach it.`;
   useGSAP(() => {
     gsap.from(".social-link", {
       y: 100,
@@ -38,7 +39,7 @@ const Contact = () => {
     >
       <div>
         <AnimatedHeaderSection
-          subTitle={"You Dream It, I Code it"}
+          subTitle={"Tell me what you need built"}
           title={"Contact"}
           text={text}
           textColor={"text-white"}

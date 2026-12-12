@@ -27,9 +27,9 @@ const Works = () => {
   useVelocitySkew(workListRef, { max: 2.5, factor: 0.04 });
 
   const [currentIndex, setCurrentIndex] = useState(null);
-  const text = `A collection of carefully crafted projects
-    showcasing innovative solutions and
-    creative excellence.`;
+  const text = `Production systems, client products,
+    and experiments — ranked by what
+    they prove, not how they look.`;
 
   const mouse = useRef({ x: 0, y: 0 });
   const moveX = useRef(null);
@@ -142,7 +142,7 @@ const Works = () => {
       className="flex flex-col min-h-screen rounded-t-4xl bg-black pb-20"
     >
       <AnimatedHeaderSection
-        subTitle={"Crafting Digital Experiences That Matter"}
+        subTitle={"Shipped, tested, and in production"}
         title={"Works"}
         text={text}
         textColor={"text-white"}

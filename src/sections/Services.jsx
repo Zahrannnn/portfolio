@@ -5,9 +5,9 @@ import { useMediaQuery } from "react-responsive";
 import { gsap, useGSAP } from "../lib/gsap";
 
 const Services = () => {
-  const text = `I build secure, high-performance full-stack apps
-    with smooth UX to drive growth
-    not headaches.`;
+  const text = `Full-stack product engineering:
+    design, build, test, deploy —
+    with the receipts to back it up.`;
   const serviceRefs = useRef([]);
   const isDesktop = useMediaQuery({ minWidth: "48rem" }); //768px
 

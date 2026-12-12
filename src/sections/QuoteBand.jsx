@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import { Icon } from "@iconify/react/dist/iconify.js";
-import { testimonials } from "../constants";
+import { highlights } from "../constants";
 import { gsap, useGSAP } from "../lib/gsap";
 import { useVelocitySkew } from "../lib/motion";
 import TextZoo from "../components/TextZoo";
@@ -75,72 +75,36 @@ const QuoteBand = () => {
             className="h-4 w-4 text-[color:var(--color-gold)]"
             aria-hidden
           />
-          Trust, earned in production
+          Numbers, not adjectives
         </p>
         <p className="font-amiamie-round text-sm tracking-wide text-black/45 sm:text-right">
           <span className="text-[color:var(--color-gold)]">
-            {String(testimonials.length).padStart(2, "0")}
+            {String(highlights.length).padStart(2, "00")}
           </span>
           <span className="mx-2 text-black/25">/</span>
-          quotes from real builds
+          receipts from shipped work
         </p>
       </div>
 
-      {/* Quote wall */}
+      {/* Highlight wall */}
       <div className="relative" ref={wallRef}>
-        {testimonials.map((t, i) => (
+        {highlights.map((h, i) => (
           <figure
-            key={t.id}
+            key={h.id}
             className={`quote-line py-5 md:py-6 ${
               i > 0 ? "border-t border-black/5" : ""
             }`}
           >
             <blockquote className="flex items-baseline justify-center gap-3 md:gap-5">
-              <Icon
-                icon="lucide:quote"
-                aria-hidden
-                className="h-4 w-4 shrink-0 translate-y-1 text-[color:var(--color-gold)] md:h-5 md:w-5"
-              />
               <p className="font-amiamie text-[clamp(1.35rem,3.2vw,2.6rem)] font-light leading-snug text-black/90">
-                {t.quote}
+                <span className="font-semibold text-[color:var(--color-gold)]">
+                  {h.stat}
+                </span>{" "}
+                {h.label}
               </p>
             </blockquote>
-            <figcaption className="mt-2.5 flex items-center justify-center gap-3 text-[10px] uppercase tracking-[0.3em] text-black/45">
-              <span aria-hidden className="h-px w-6 bg-[color:var(--color-gold)]/80" />
-              <span>
-                {t.author}
-                <span className="mx-2 text-black/20">·</span>
-                {t.href ? (
-                  <a
-                    href={t.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-black/55 transition-colors duration-300 hover:text-black"
-                  >
-                    <TextZoo text={t.project} />
-                  </a>
-                ) : (
-                  t.project
-                )}
-              </span>
-            </figcaption>
           </figure>
         ))}
-      </div>
-
-      {/* Hand-off to contact */}
-      <div className="mt-14 flex justify-center">
-        <a
-          href="#contact"
-          className="group flex items-center gap-3 rounded-full border border-black/25 px-7 py-3 text-[11px] uppercase tracking-[0.3em] text-black/70 transition-all duration-300 hover:border-black hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--color-gold)]"
-        >
-          Your project could be next
-          <Icon
-            icon="lucide:arrow-down"
-            aria-hidden
-            className="h-4 w-4 transition-transform duration-300 group-hover:translate-y-0.5"
-          />
-        </a>
       </div>
     </section>
   );

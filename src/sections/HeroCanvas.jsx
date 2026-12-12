@@ -65,7 +65,11 @@ export default function HeroCanvas({ isMobile, onLoadComplete }) {
       <AdaptiveEvents />
       <ambientLight intensity={isMobile ? 0.65 : 0.5} />
       <Float speed={isMobile ? 0.35 : 0.5} floatIntensity={isMobile ? 0.4 : 1}>
-        <Planet scale={isMobile ? 0.7 : 1} lowDetail={isMobile} />
+        <Planet
+          scale={isMobile ? 0.55 : 1}
+          lowDetail={isMobile}
+          position={isMobile ? [0.9, -1.2, 0] : [0, 0, 0]}
+        />
       </Float>
       {!isMobile ? (
         <Environment resolution={128}>

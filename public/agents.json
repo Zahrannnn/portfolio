@@ -12,10 +12,10 @@
     "email": "info@mzahran.tech",
     "phone": "+20 109 208 8922",
     "github": "https://github.com/Zahrannnn",
-    "linkedin": "https://www.linkedin.com/in/mohamed-zahran-383859222/",
+    "linkedin": "https://www.linkedin.com/in/zahran-numberone",
     "instagram": "https://www.instagram.com/zahranzone/"
   },
-  "summary": "Software engineer at RICOH Europe (formerly CORELIA) shipping six production enterprise systems in parallel, end to end: React 19 and Next.js front ends, NestJS and ASP.NET Core services, PostgreSQL, MongoDB, and SQL Server. Builds real-time dashboards, 3D web experiences with React Three Fiber, Arabic RTL/i18n product UIs, and agentic AI systems (LangGraph pipelines, LLM tool-calling with SSE streaming) gated by automated test suites. Previously full-stack engineer for NedSwiss (Switzerland), and frontend lead of GDSC at Shorouk Academy teaching 50+ students.",
+  "summary": "Software engineer at RICOH Europe (formerly CORELIA) shipping six production enterprise systems in parallel, end to end: React 19 and Next.js front ends, NestJS and ASP.NET Core services, PostgreSQL, MongoDB, and SQL Server. Freelance work includes a government assessment platform for Egypt's automotive sector (853 automated tests) and a residential portal backend that took over a live database of 1,051 users. Works with coding agents (Claude Code, Codex) daily, reviewing and gating every merge on CI test suites. Previously full-stack engineer for NedSwiss (Switzerland), and frontend lead of GDSC at Shorouk Academy teaching 50+ students.",
   "experience": [
     {
       "title": "Full Stack Engineer",
@@ -28,7 +28,7 @@
         "3D Building & Space Viewer: Dollhouse/Panorama/Split modes with room-aware navigation (React 19, React Three Fiber)",
         "Tailgating Detection System: real-time anomaly dashboard with live MJPEG streams and license-plate OCR workflows",
         "AGL Invoice Management: OCR-backed invoice verification pipeline over SharePoint and AS400",
-        "RicohFacturation: supplier invoice control platform in Blazor WebAssembly + ASP.NET Core with PostgreSQL",
+        "RicohFacturation: supplier invoice control platform in Blazor Web App (.NET 9) + ASP.NET Core with PostgreSQL",
         "Authored the team's Next.js frontend boilerplate: typed routes, Zod boundary guards, Vitest/Playwright, Docker behind Nginx via GitLab CI"
       ]
     },
@@ -49,7 +49,9 @@
       "location": "Shorouk City, Egypt",
       "start": "2023-08",
       "end": "2025-06",
-      "highlights": ["Ran hands-on React, Next.js, and TypeScript workshops for 50+ students"]
+      "highlights": [
+        "Ran hands-on React, Next.js, and TypeScript workshops for 50+ students"
+      ]
     }
   ],
   "skills": [
@@ -91,5 +93,7 @@
     "degree": "BSc in Computer Science",
     "institution": "Shorouk Academy, Cairo",
     "gpa": "3.8/4.0"
-  }
+  },
+  "resume": "https://mzahran.tech/resume.pdf",
+  "notes": "https://notes.mzahran.tech"
 }

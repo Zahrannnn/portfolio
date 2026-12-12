@@ -9,9 +9,9 @@ const About = () => {
   const aboutText = `I’m Mohamed Zahran, a software engineer at RICOH Europe (formerly Corelia).
     I ship enterprise systems end to end: six production systems in parallel, from technical design through deployment and stabilization.
     That means React 19 and Next.js front ends, NestJS and ASP.NET Core services, PostgreSQL, MongoDB, and SQL Server underneath — with tested boundaries and performance-minded UI throughout.
-    GSAP and Framer Motion when motion earns its place, and agentic tooling when it helps teams move faster.
-    I’ve built multi-tenant CRMs, government healthcare portals, Arabic RTL storefronts, and AI pipelines running in production across Egypt and Europe.
-    Let’s connect and build something that feels intentional.`;
+    Outside work I build for clients in Egypt: a government assessment platform carrying 853 automated tests, and a residential portal backend that took over a live database of 1,051 users.
+    GSAP and Framer Motion when motion earns its place, and coding agents (Claude Code, Codex) reviewed line by line before anything merges.
+    Let’s connect and build something that holds up.`;
   useGSAP(() => {
     gsap.to("#about", {
       scale: 0.8,
@@ -27,7 +27,7 @@ const About = () => {
   return (
     <section id="about" className="min-h-screen bg-black rounded-b-4xl">
       <AnimatedHeaderSection
-        subTitle={"Code with purpose, Built to scale"}
+        subTitle={"Real systems, real constraints"}
         title={"About"}
         text={text}
         textColor={"text-white"}

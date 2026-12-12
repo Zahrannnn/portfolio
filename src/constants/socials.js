@@ -3,7 +3,7 @@ export const socials = [
   { name: "Instagram", href: "https://www.instagram.com/zahranzone/" },
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/in/mohamed-zahran-383859222/",
+    href: "https://www.linkedin.com/in/zahran-numberone/",
   },
   { name: "GitHub", href: "https://github.com/Zahrannnn" },
   { name: "Discord", href: "https://discord.gg/zahran5045" },

@@ -16,8 +16,8 @@ const Hero = () => {
   const figureRef = useRef(null);
   const [modelReady, setModelReady] = useState(false);
   const text = `Software engineer at RICOH Europe.
-   Enterprise systems, end to end:
-    TypeScript, Node.js, .NET, agentic AI.`;
+   Enterprise systems end to end:
+    React, Next.js, .NET, Node.js.`;
 
   // Exit choreography: the copy lifts away and fades while the planet lags
   // behind at a slower rate — two-speed parallax makes the hero sink under
@@ -52,13 +52,13 @@ const Hero = () => {
       >
         <div ref={contentRef} className="relative z-10 flex flex-col justify-end min-h-screen ">
           <AnimatedHeaderSection
-            subTitle={"Building with craft and joy"}
-            title={"ZAHRAN"}
+            subTitle={"Building systems that hold up in production"}
+            title={"MOHAMED ZAHRAN"}
             text={text}
             textColor={"text-black"}
             paintImmediately
           />
-          <div className="self-end p-10 -mt-15">
+          <div className="self-end flex flex-wrap items-center gap-4 p-10 -mt-15">
             <Magnet padding={100} disabled={false} magnetStrength={5}>
               <a
                 href="#work"
@@ -69,6 +69,16 @@ const Hero = () => {
                 className="inline-block px-8 py-3 bg-black text-white rounded-full text-lg font-semibold transition-transform hover:scale-105"
               >
                 View My Work
+              </a>
+            </Magnet>
+            <Magnet padding={100} disabled={false} magnetStrength={5}>
+              <a
+                href="/resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block px-8 py-3 border-2 border-black text-black rounded-full text-lg font-semibold transition-transform hover:scale-105 hover:bg-black hover:text-white"
+              >
+                Download CV
               </a>
             </Magnet>
           </div>

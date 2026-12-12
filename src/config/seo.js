@@ -32,7 +32,7 @@ export const seoConfig = {
   social: {
     twitter: "@zahranzone",
     github: "https://github.com/Zahrannnn",
-    linkedin: "https://www.linkedin.com/in/mohamed-zahran-383859222/",
+    linkedin: "https://www.linkedin.com/in/zahran-numberone/",
     email: "info@mzahran.tech",
     phone: "+20 109 208 8922",
   },
@@ -67,7 +67,7 @@ export const seoConfig = {
       },
       sameAs: [
         "https://github.com/Zahrannnn",
-        "https://www.linkedin.com/in/mohamed-zahran-383859222/",
+        "https://www.linkedin.com/in/zahran-numberone/",
         "https://www.instagram.com/zahranzone/",
       ],
       knowsAbout: [
